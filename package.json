@@ -4,7 +4,7 @@
   "title": "ClearCaption YouTube Transcript",
   "description": "Get the transcript or SRT subtitles of any YouTube video, optionally translated with timestamps kept.",
   "icon": "icon.png",
-  "author": "clearcaption",
+  "author": "andrii2203",
   "categories": ["Media", "Productivity", "Developer Tools"],
   "license": "MIT",
   "platforms": ["macOS", "Windows"],
